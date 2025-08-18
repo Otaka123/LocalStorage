@@ -1,0 +1,17 @@
+G:\Storege\FileStorage\bin\Debug\net8.0\FileStorage.deps.json
+G:\Storege\FileStorage\bin\Debug\net8.0\FileStorage.runtimeconfig.json
+G:\Storege\FileStorage\bin\Debug\net8.0\FileStorage.dll
+G:\Storege\FileStorage\bin\Debug\net8.0\FileStorage.pdb
+G:\Storege\FileStorage\bin\Debug\net8.0\Common.dll
+G:\Storege\FileStorage\bin\Debug\net8.0\Common.pdb
+G:\Storege\FileStorage\obj\Debug\net8.0\FileStorage.csproj.AssemblyReference.cache
+G:\Storege\FileStorage\obj\Debug\net8.0\FileStorage.GeneratedMSBuildEditorConfig.editorconfig
+G:\Storege\FileStorage\obj\Debug\net8.0\FileStorage.AssemblyInfoInputs.cache
+G:\Storege\FileStorage\obj\Debug\net8.0\FileStorage.AssemblyInfo.cs
+G:\Storege\FileStorage\obj\Debug\net8.0\FileStorage.csproj.CoreCompileInputs.cache
+G:\Storege\FileStorage\obj\Debug\net8.0\FileStor.B9846087.Up2Date
+G:\Storege\FileStorage\obj\Debug\net8.0\FileStorage.dll
+G:\Storege\FileStorage\obj\Debug\net8.0\refint\FileStorage.dll
+G:\Storege\FileStorage\obj\Debug\net8.0\FileStorage.pdb
+G:\Storege\FileStorage\obj\Debug\net8.0\FileStorage.genruntimeconfig.cache
+G:\Storege\FileStorage\obj\Debug\net8.0\ref\FileStorage.dll

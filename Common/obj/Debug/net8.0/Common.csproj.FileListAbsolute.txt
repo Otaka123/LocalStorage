@@ -1,0 +1,12 @@
+G:\Storege\Common\bin\Debug\net8.0\Common.deps.json
+G:\Storege\Common\bin\Debug\net8.0\Common.dll
+G:\Storege\Common\bin\Debug\net8.0\Common.pdb
+G:\Storege\Common\obj\Debug\net8.0\Common.csproj.AssemblyReference.cache
+G:\Storege\Common\obj\Debug\net8.0\Common.GeneratedMSBuildEditorConfig.editorconfig
+G:\Storege\Common\obj\Debug\net8.0\Common.AssemblyInfoInputs.cache
+G:\Storege\Common\obj\Debug\net8.0\Common.AssemblyInfo.cs
+G:\Storege\Common\obj\Debug\net8.0\Common.csproj.CoreCompileInputs.cache
+G:\Storege\Common\obj\Debug\net8.0\Common.dll
+G:\Storege\Common\obj\Debug\net8.0\refint\Common.dll
+G:\Storege\Common\obj\Debug\net8.0\Common.pdb
+G:\Storege\Common\obj\Debug\net8.0\ref\Common.dll
